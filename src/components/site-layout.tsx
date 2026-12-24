@@ -21,7 +21,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <LuxeBackground />
       <PromoBanner />
       <Nav />
-      <main className="relative z-10">{children}</main>
+      <main className="relative z-10 overflow-x-clip">{children}</main>
       <div className="relative z-10">
         <Footer />
       </div>
